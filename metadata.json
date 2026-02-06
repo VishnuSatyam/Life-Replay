@@ -1,0 +1,7 @@
+{
+  "name": "Life Replay – Your Personal AI Analyst",
+  "description": "Analyze your life events through photos, voice notes, and documents to discover hidden patterns and gain personal insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
